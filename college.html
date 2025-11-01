@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SPPU Admin Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.9.1/font/bootstrap-icons.css">
+  <style>
+    body {background:#f6f7fb;}
+    .sidebar{background:#e7f0fa;min-height:100vh;border-right:1.5px solid #ddeeff;}
+    .sidebar .nav-link{color:#19304d; font-weight:500;}
+    .sidebar .nav-link.active,.sidebar .nav-link:hover{color:#3377eb;}
+    .logo{width:48px;}
+    .card-faculty{background:#e3fcef;}
+    .card-courses{background:#e7f0fa;}
+    .card-placements{background:#fdf6e3;}
+    .card-students{background:#fae7ee;}
+    .card{border-radius:12px;border:0;box-shadow:0 2px 8px rgba(30,42,89,.08);}
+    .college-name{font-weight:700;color:#3377eb;}
+  </style>
+</head>
+<body>
+<div class="container-fluid"><div class="row">
+<nav class="sidebar col-md-2 p-3">
+  <img src="logo.png" alt="SPPU Logo" class="logo mb-3">
+  <ul class="nav flex-column">
+    <li class="nav-item mb-2"><a class="nav-link active" href="#"><i class="bi bi-grid-1x2"></i> Dashboard</a></li>
+    <li class="nav-item mb-2"><a class="nav-link" href="#"><i class="bi bi-mortarboard"></i> Academic</a></li>
+    <li class="nav-item mb-2"><a class="nav-link" href="#"><i class="bi bi-pen"></i> Exams</a></li>
+    <li class="nav-item mb-2"><a class="nav-link" href="#"><i class="bi bi-circular-arrow-right"></i> Results</a></li>
+    <li class="nav-item mb-2"><a class="nav-link" href="#"><i class="bi bi-power"></i> Logout</a></li>
+  </ul>
+</nav>
+<main class="col-md-10 px-4">
+  <div class="d-flex justify-content-between align-items-center pt-3">
+    <div>
+      <div class="fs-4 fw-bold">Dashboard</div>
+      <div class="fw-light small text-muted mb-2">Quickly access the important data!</div>
+    </div>
+    <span class="college-name fs-6">Savitribai Phule Pune University</span>
+  </div>
+  <div class="row g-2 mt-2">
+    <div class="col-6 col-md-3"><div class="card card-faculty p-3 text-center">
+      <div class="fw-bold text-muted mb-1">Faculty</div><div class="fs-3 text-success">85</div></div></div>
+    <div class="col-6 col-md-3"><div class="card card-courses p-3 text-center">
+      <div class="fw-bold text-muted mb-1">Courses</div><div class="fs-3 text-primary">38</div></div></div>
+    <div class="col-6 col-md-3"><div class="card card-placements p-3 text-center">
+      <div class="fw-bold text-muted mb-1">Placements</div><div class="fs-3 text-info">250</div></div></div>
+    <div class="col-6 col-md-3"><div class="card card-students p-3 text-center">
+      <div class="fw-bold text-muted mb-1">Students</div><div class="fs-3 text-danger">1200</div></div></div>
+  </div>
+  <div class="row mt-3">
+    <div class="col-lg-8">
+      <div class="card p-3">
+        <div class="d-flex justify-content-between align-items-center mb-2">
+          <div class="fs-6 fw-bold">Notice Board <span class="badge bg-danger ms-1">New</span></div>
+          <a href="#" class="small text-decoration-none text-muted">Refresh</a>
+        </div>
+        <div class="small mb-2"><b>Students are informed to collect the Admit card!</b>
+          <br><span class="text-secondary">Pay the dues in all laboratories and then you can collect the admit card for exams from HOD.</span>
+        </div>
+        <div class="small text-muted mb-1">This is just another cool notice from the college!</div>
+        <div class="small text-muted">VTU 1st sem exams from 27th has been postponed!</div>
+      </div>
+    </div>
+  </div>
+</main>
+</div></div>
+</body>
+</html>
